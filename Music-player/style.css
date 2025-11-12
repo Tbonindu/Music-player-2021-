@@ -1,0 +1,278 @@
+html, body {
+  height: 100%;
+  width: 100%;
+}
+
+.bodyheader{
+  background-color: #081849;
+  height:15%;
+  width:100%;
+  position:fixed;
+}
+#logoimg img{
+  border-radius: 50%;
+  width:50px;
+  margin:10px;
+}
+#logoname{
+  font-size:40px;
+  color:white;
+  font-weight:bold;
+  margin: 12px;
+}
+#logo{
+  display:flex;
+  
+}
+#maindivision{
+  background: url(HTML_image.jpg);
+  padding-top:120px;
+  padding-bottom: 120px;
+  background-size:cover;
+  background-position: center;
+}
+.sectionheading{
+  color:white;
+  font-size:40px;
+  font-weight:bold;
+  margin:12px;
+  padding-left:25%;
+}
+.coverimg{
+  margin:10px;
+  border-radius: 20px;
+  border:2px solid white;
+  overflow:hidden;
+  
+}
+.coverimg img{
+  width:100%;
+  height:100%;
+}
+.sectioncontent{
+  display:flex;
+  margin-left:24px;
+  margin-right:24px;
+  
+}
+
+.sectioncontent1{
+  display:flex;
+  margin-left:120px;
+  margin-right:24px;
+}
+
+.playsong{
+  height:150px;
+  width:250px;
+  overflow: hidden;
+  border: 3px solid white;
+  border-radius: 5px;
+  margin:5px;
+  position:relative;
+}
+.songimage{
+  width:120px;
+  top:23px;
+  left:14px;
+  overflow:hidden;
+  position:absolute;
+}
+
+.songimage img{
+  width:78%;
+}
+
+.playsong h3{
+  text-align:center;
+  margin-left:82px;
+  color:white;
+}
+
+.playsong h4{
+  text-align:center;
+  margin-left:85px;
+  color:white;
+}
+
+.playbutton{
+  position:absolute;
+  left:0;
+  top:21px;
+  text-align:left;
+  padding-top:33px;
+  font-size:x-large;
+  padding-left:50px;
+  color:white;
+  display:none;
+
+}
+.playsong:hover .playbutton{
+  display:block;
+}
+  
+#living{
+  text-align:center;
+  margin-left:110px;
+  color:white;
+}
+
+.artistimage{
+  margin:10px;
+  border-radius: 50%;
+  border: 3px solid white;
+  width: 160px;
+  height:165px;
+  overflow:hidden;
+}
+
+.sectioncontent{
+  display:flex;
+  margin-left:200px;
+  margin-right:25px;
+}
+
+.artistimage img{
+  width:100%;
+  height:100%;
+}
+
+.artistimage:hover p{
+  color: white;
+  padding-left: 12px;
+  font-size: 20px;
+  transform: translateY(-120px);
+  transition: 0.5s ease-out;
+}
+
+.artistimage a{
+  text-decoration: none;
+}
+
+.artistimage:hover img{
+  filter: blur(4px);
+}
+
+.stationimage{
+  margin:10px;
+  border-radius: 50%;
+  border: 3px solid white;
+  width: 160px;
+  height:165px;
+  overflow:hidden;
+}
+
+.sectioncontent{
+  display:flex;
+  margin-left:200px;
+  margin-right:25px;
+}
+
+.stationimage img{
+  width:100%;
+  height:100%;
+}
+
+.stationimage:hover p{
+  color: white;
+  padding-left: 12px;
+  font-size: 20px;
+  transform: translateY(-120px) translateX(40px);
+  transition: 0.5s ease-out;
+}
+
+
+
+
+.stationimage:hover img{
+   filter: blur(4px);
+}
+  filter: blur(4px);
+
+.stationimage{
+  margin:10px;
+  border-radius: 50%;
+  border: 3px solid white;
+  width: 160px;
+  height:165px;
+  overflow:hidden;
+}
+
+.sectioncontent{
+  display:flex;
+  margin-left:200px;
+  margin-right:25px;
+}
+
+.stationimage img{
+  width:100%;
+  height:100%;
+}
+
+.stationimage:hover p{
+  color: white;
+  padding-left: 12px;
+  font-size: 20px;
+  transform: translateY(-120px) translateX(40px);
+  transition: 0.5s ease-out;
+}
+
+
+
+
+.stationimage:hover img{
+   filter: blur(4px);
+}
+  filter: blur(4px);
+
+
+.songtile{
+  box-shadow: 3px 3px 3px #5eb6e9;
+  border: 3px solid black;
+  border-radius: 5px;
+  height:150px;
+  width:140px;
+  margin:10px;
+  padding:5px;
+  position:relative;
+}
+
+.songtileimage img{
+  width:100%;
+  height:100%;
+}
+
+.songtileimage{
+  width:100%;
+  height:70%;
+}
+
+.songtile h3,h4{
+  font-size:14px;
+  margin:0px;
+  text-align:center;
+}
+
+.songtile h4{
+  text-align:center;
+  margin-left:0px;
+}
+
+
+.mood_details{
+  position:absolute;
+  top:0;
+  left:0;
+  color:white;
+  width:100%;
+  height:100%;
+  text-align: center;
+  vertical-align: middle;
+  padding-top: 30px;
+  font-size: 15px;
+}
+
+.latest_release{
+  
+  
+}
